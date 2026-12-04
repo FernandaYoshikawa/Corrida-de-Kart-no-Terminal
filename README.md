@@ -95,5 +95,5 @@ Desenvolvido pela equipe:
 
 * **FERNANDA** - *Desenvolvimento do código em C* - [GitHub](https://github.com)
 * **ARTHUR** - *Banco de dados / Lógica* - [GitHub](https://github.com)
-* **** - *Testes e documentação* - [GitHub](https://github.com)
+
 
