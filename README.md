@@ -84,7 +84,7 @@ kart.exe
 As seguintes ferramentas e tecnologias foram usadas na construção do projeto:
 
 - **Linguagem:** C (`stdio.h`, `locale.h`)
-- **Banco de Dados:** *(Adicione aqui se houver integração com SQLite/MySQL ou arquivos `.txt`/`.csv`)*
+- **Banco de Dados:** * SQLite*
 - **Versionamento:** Git & GitHub
 
 ---
